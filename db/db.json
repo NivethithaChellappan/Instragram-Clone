@@ -1,0 +1,316 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "John_doe",
+        "profile_pic": "src/assets/img-1.jpg"
+      },
+      "image": "src/assets/post-1.webp",
+      "caption": "Enjoying the day 🌞",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice",
+          "comment": "Nice pic ❤️"
+        }
+      ],
+      "timestamp": "2025-01-01T10:30:00"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Alex",
+        "profile_pic": "src/assets/img-2.jpg"
+      },
+      "image": "src/assets/post-2.jpg",
+      "caption": "Coffee time ☕",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Looks tasty 😍"
+        }
+      ],
+      "timestamp": "2025-01-02T08:15:00"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Nivethitha",
+        "profile_pic": "src/assets/img-3.jpg"
+      },
+      "image": "src/assets/post-3.jpg",
+      "caption": "Travel vibes ✈️🌴",
+      "likes": 230,
+      "comments": [
+        {
+          "user": "Nivethitha",
+          "comment": "Amazing place 😍"
+        }
+      ],
+      "timestamp": "2025-01-03T18:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "sara_k",
+        "profile_pic": "src/assets/img-4.jpg"
+      },
+      "image": "src/assets/post-4.jpg",
+      "caption": "Nature vibes 🌿",
+      "likes": 180,
+      "comments": [
+        {
+          "user": "mark_07",
+          "comment": "So peaceful 😌"
+        }
+      ],
+      "timestamp": "2025-01-04T16:20:00"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "rohan_m",
+        "profile_pic": "src/assets/img-5.jpg"
+      },
+      "image": "src/assets/post-5.jpg",
+      "caption": "Weekend trip 🚗",
+      "likes": 260,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Enjoy bro 🔥"
+        }
+      ],
+      "timestamp": "2025-01-05T12:10:00"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "priya_s",
+        "profile_pic": "src/assets/img-6.jpg"
+      },
+      "image": "src/assets/post-6.jpg",
+      "caption": "Traditional look 💫",
+      "likes": 340,
+      "comments": [
+        {
+          "user": "sara_k",
+          "comment": "Beautiful 😍"
+        }
+      ],
+      "timestamp": "2025-01-06T18:40:00"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "kevin_r",
+        "profile_pic": "src/assets/img-7.jpg"
+      },
+      "image": "src/assets/post-7.jpg",
+      "caption": "Coding all night 💻",
+      "likes": 150,
+      "comments": [
+        {
+          "user": "rohan_m",
+          "comment": "Relatable 😂"
+        }
+      ],
+      "timestamp": "2025-01-07T23:00:00"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "meena_v",
+        "profile_pic": "src/assets/img-8.jpg"
+      },
+      "image": "src/assets/post-8.jpg",
+      "caption": "Homemade food 🍲",
+      "likes": 275,
+      "comments": [
+        {
+          "user": "priya_s",
+          "comment": "Yummy 😋"
+        }
+      ],
+      "timestamp": "2025-01-08T13:30:00"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "arjun_p",
+        "profile_pic": "src/assets/img-9.jpg"
+      },
+      "image": "src/assets/post-9.jpg",
+      "caption": "Sunset love 🌅",
+      "likes": 310,
+      "comments": [
+        {
+          "user": "meena_v",
+          "comment": "Wow ❤️"
+        }
+      ],
+      "timestamp": "2025-01-09T18:55:00"
+    },
+    {
+      "id": "10",
+      "user": {
+        "id": 110,
+        "username": "nisha_t",
+        "profile_pic": "src/assets/img-10.jpg"
+      },
+      "image": "src/assets/post-10.jpg",
+      "caption": "New beginnings ✨",
+      "likes": 400,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "All the best 🙌"
+        }
+      ],
+      "timestamp": "2025-01-10T08:00:00"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "John",
+    "profile_pic": "src/assets/img-5.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "John_doe",
+      "profile_pic": "src/assets/img-1.jpg"
+    },
+    {
+      "id": "102",
+      "username": "Alex",
+      "profile_pic": "src/assets/img-2.jpg"
+    },
+    {
+      "id": "103",
+      "username": "Nivethitha",
+      "profile_pic": "src/assets/img-3.jpg"
+    },
+    {
+      "id": "104",
+      "username": "Vinoth",
+      "profile_pic": "src/assets/img-4.jpg"
+    },
+    {
+      "id": "105",
+      "username": "Karthik",
+      "profile_pic": "src/assets/img-5.jpg"
+    },
+    {
+      "id": "106",
+      "username": "Priya",
+      "profile_pic": "src/assets/img-6.jpg"
+    },
+    {
+      "id": "107",
+      "username": "Ajay",
+      "profile_pic": "src/assets/img-7.jpg"
+    },
+    {
+    "id": "108",
+    "username": "Divya",
+    "profile_pic": "src/assets/img-8.jpg"
+  },
+  {
+    "id": "109",
+    "username": "Surya",
+    "profile_pic": "src/assets/img-9.jpg"
+  },
+  {
+    "id": "110",
+    "username": "Meena",
+    "profile_pic": "src/assets/img-10.jpg"
+  }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "John_doe",
+        "profile_pic": "src/assets/img-1.jpg"
+      },
+      "image": "/src/assets/st-1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Alex",
+        "profile_pic": "src/assets/img-2.jpg"
+      },
+      "image": "/src/assets/st-2.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Nivethitha",
+        "profile_pic": "src/assets/img-3.jpg"
+      },
+      "image": "/src/assets/st-3.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "meena",
+        "profile_pic": "src/assets/img-4.jpg"
+      },
+      "image": "/src/assets/st-4.jpg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "karthik",
+        "profile_pic": "src/assets/img-5.jpg"
+      },
+      "image": "/src/assets/st-5.jpg"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "priya",
+        "profile_pic": "src/assets/img-6.jpg"
+      },
+      "image": "/src/assets/st-6.jpg"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "suresh",
+        "profile_pic": "src/assets/img-7.jpg"
+      },
+      "image": "/src/assets/st-7.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "102",
+      "username": "Alex"
+    },
+    {
+      "id": "107",
+      "username": "Ajay"
+    }
+  ]
+}
